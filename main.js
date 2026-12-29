@@ -126,13 +126,13 @@ function ageClassification(n) {
     if (n > 24 && n <= 44) {
         return 'Молодість';
     }
-    if (n > 45 && n <= 65) {
+    if (n > 44 && n <= 65) {
         return 'Зрілість';
     }
-    if (n > 66 && n <= 75) {
+    if (n > 65 && n <= 75) {
         return 'Старість';
     }
-    if (n > 76 && n <= 90) {
+    if (n > 75 && n <= 90) {
         return 'Довголіття';
     }
     else {
@@ -152,6 +152,16 @@ console.log('ageClassification(122.01) === null:', ageClassification(122.01) ===
 console.log('ageClassification(-1):', ageClassification(-1));
 console.log("ageClassification('28'):", ageClassification('28'));
 console.log('ageClassification(NaN):', ageClassification(NaN));
+
+ageClassification(44.01) === 'Зрілість';
+console.log('ageClassification(44.01) === Зрілість:', ageClassification(44.01) === 'Зрілість');
+
+ageClassification(65.01) === 'Старість';
+console.log('ageClassification(65.01) === Старість:', ageClassification(65.01) === 'Старість');
+
+ageClassification(75.01) === 'Довголіття';
+console.log('ageClassification(75.01) === Довголіття:', ageClassification(75.01) === 'Довголіття');
+
 /*
  * Контрольні приклади. Кожна перевірка має надрукувати true:
  * ageClassification(0) === 'Дитинство'
